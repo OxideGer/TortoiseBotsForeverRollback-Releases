@@ -1,8 +1,8 @@
 <div align="center">
 
-![TortoiseRollback: Never rush a tortoise. Not even with an update.](images/banner.png)
+![TortoiseBotsForeverRollback: Never rush a tortoise. Not even with an update.](images/banner.png)
 
-### Battle.net only knows forward. TortoiseRollback knows the way back.
+### Battle.net only knows forward. TortoiseBotsForeverRollback knows the way back.
 
 Lists every released version of World of Warcraft: Forever and installs the one your server needs, next to your current game.<br>
 For players on servers with [TortoiseBotsForever](https://gitlab.com/tortoisebots/TortoiseBotsForever).
@@ -12,7 +12,7 @@ For players on servers with [TortoiseBotsForever](https://gitlab.com/tortoisebot
 ![Languages](https://img.shields.io/badge/English_•_Deutsch-8FE38A?style=for-the-badge&labelColor=081512)
 ![License](https://img.shields.io/badge/license-freeware-D0A8FF?style=for-the-badge&labelColor=081512)
 
-**[⬇ Download 1.0.0](https://github.com/OxideGer/TortoiseRollback-Releases/releases/tag/v1.0.0)** · [Features](#features) · [Getting started](#getting-started) · [Manual](manual.md) · [Changelog](CHANGELOG.md)
+**[⬇ Download 1.0.0](https://github.com/OxideGer/TortoiseBotsForeverRollback-Releases/releases/tag/v1.0.0)** · [Features](#features) · [Getting started](#getting-started) · [Manual](manual.md) · [Changelog](CHANGELOG.md)
 
 </div>
 
@@ -20,14 +20,14 @@ For players on servers with [TortoiseBotsForever](https://gitlab.com/tortoisebot
 
 ## Why
 
-An update arrives, Battle.net installs it, and your server does not accept the new game yet. Battle.net has no button for going back. TortoiseRollback has one, and it takes minutes instead of a full download.
+An update arrives, Battle.net installs it, and your server does not accept the new game yet. Battle.net has no button for going back. TortoiseBotsForeverRollback has one, and it takes minutes instead of a full download.
 
 ## Features
 
 | | |
 |---|---|
 | 🐢 **Every version** | The full list of released versions. New ones show up by themselves |
-| 🎯 **Knows your server** | Finds the newest TortoiseBots package for ForeverCore at every start, marks each version it accepts and recommends the right one |
+| 🎯 **Knows your server** | Finds the newest TortoiseBotsForever package for ForeverCore at every start, marks each version it accepts and recommends the right one |
 | ♻️ **Reuses your game** | Files you already have are copied. Often only a few hundred MB are left to download |
 | 🛡️ **Leaves your game alone** | Your installed game is only read. The chosen version gets its own folder |
 | ✅ **Checks every file** | Damaged files are fetched again. A finished installation can be checked and repaired |
@@ -46,12 +46,12 @@ An update arrives, Battle.net installs it, and your server does not accept the n
 
 | System | Download | Start |
 |---|---|---|
-| Windows 10 and 11 (64-bit) | [windows-x64.zip](https://github.com/OxideGer/TortoiseRollback-Releases/releases/download/v1.0.0/TortoiseRollback-1.0.0-windows-x64.zip) | `TortoiseRollback.exe`. Not signed, so Windows may ask before the first start |
-| Linux (x64, with a desktop) | [linux-x64.tar.gz](https://github.com/OxideGer/TortoiseRollback-Releases/releases/download/v1.0.0/TortoiseRollback-1.0.0-linux-x64.tar.gz) | `TortoiseRollback`. Installs the Windows game for Wine or Proton |
-| macOS 14 or newer, Apple silicon | [macos-arm64.zip](https://github.com/OxideGer/TortoiseRollback-Releases/releases/download/v1.0.0/TortoiseRollback-1.0.0-macos-arm64.zip) | `TortoiseRollback.app`. Not notarized: allow the first start under System Settings › Privacy & Security |
-| macOS 14 or newer, Intel | [macos-x64.zip](https://github.com/OxideGer/TortoiseRollback-Releases/releases/download/v1.0.0/TortoiseRollback-1.0.0-macos-x64.zip) | same as above |
+| Windows 10 and 11 (64-bit) | [windows-x64.zip](https://github.com/OxideGer/TortoiseBotsForeverRollback-Releases/releases/download/v1.0.0/TortoiseBotsForeverRollback-1.0.0-windows-x64.zip) | `TortoiseBotsForeverRollback.exe`. Not signed, so Windows may ask before the first start |
+| Linux (x64, with a desktop) | [linux-x64.tar.gz](https://github.com/OxideGer/TortoiseBotsForeverRollback-Releases/releases/download/v1.0.0/TortoiseBotsForeverRollback-1.0.0-linux-x64.tar.gz) | `TortoiseBotsForeverRollback`. Installs the Windows game for Wine or Proton |
+| macOS 14 or newer, Apple silicon | [macos-arm64.zip](https://github.com/OxideGer/TortoiseBotsForeverRollback-Releases/releases/download/v1.0.0/TortoiseBotsForeverRollback-1.0.0-macos-arm64.zip) | `TortoiseBotsForeverRollback.app`. Not notarized: allow the first start under System Settings › Privacy & Security |
+| macOS 14 or newer, Intel | [macos-x64.zip](https://github.com/OxideGer/TortoiseBotsForeverRollback-Releases/releases/download/v1.0.0/TortoiseBotsForeverRollback-1.0.0-macos-x64.zip) | same as above |
 
-1. Extract the archive, close the game and Battle.net, start TortoiseRollback.
+1. Extract the archive, close the game and Battle.net, start TortoiseBotsForeverRollback.
 2. Take the version marked **Recommended** and press **Continue**.
 3. Check the summary and press **Install now**.
 4. Choose the new folder in your launcher. Do not add it to Battle.net, it would update the game again.
@@ -76,12 +76,12 @@ Blizzard may remove old versions at any time. Some files of the versions up to 7
 
 ## Help and downloads
 
-- Download only from the [releases of this page](https://github.com/OxideGer/TortoiseRollback-Releases/releases) and compare the file with SHA256SUMS.txt.
+- Download only from the [releases of this page](https://github.com/OxideGer/TortoiseBotsForeverRollback-Releases/releases) and compare the file with SHA256SUMS.txt.
 - If your antivirus reports a file, do not run it. Tell us the file name and the name of the detection on Discord.
-- Questions and feedback: [TortoiseBots Discord](https://discord.gg/TCXVzQW2Dt) · [ForeverCore Discord](https://discord.gg/vXBKZTMGVr)
+- Questions and feedback: [Tortuga Bay Discord](https://discord.gg/TCXVzQW2Dt) · [ForeverCore Discord](https://discord.gg/vXBKZTMGVr)
 - Like the app? [Buy me a coffee](https://www.paypal.com/paypalme/tempritscher/1) ☕
 
-Playing on ForeverCore without TortoiseBots? Take the sister app: [ForeverRollback](https://github.com/OxideGer/ForeverRollback-Releases).
+Playing on ForeverCore without TortoiseBotsForever? Take the sister app: [ForeverRollback](https://github.com/OxideGer/ForeverRollback-Releases).
 
 More apps: [ForeverLan](https://github.com/OxideGer/ForeverLan-Releases) · [Server Manager](https://github.com/OxideGer/ServerManager-Releases) · [RealmForge](https://github.com/OxideGer/RealmForge-Releases)
 

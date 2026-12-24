@@ -1,4 +1,4 @@
-TortoiseRollback - Freeware License
+TortoiseBotsForeverRollback - Freeware License
 Copyright © 2026 Tempritscher (OxideGer). All rights reserved.
 
 1. Use. You may download, install and run the unmodified application free of

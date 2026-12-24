@@ -1,4 +1,4 @@
-TortoiseRollback contains the components below. Each one keeps its own license.
+TortoiseBotsForeverRollback contains the components below. Each one keeps its own license.
 
 Under the MIT License:
 - .NET - Copyright (c) .NET Foundation and Contributors

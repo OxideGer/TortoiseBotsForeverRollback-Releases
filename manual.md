@@ -1,6 +1,6 @@
-# TortoiseRollback
+# TortoiseBotsForeverRollback
 
-Battle.net always installs the newest version of World of Warcraft: Forever. TortoiseRollback brings back the version your TortoiseBots server needs.
+Battle.net always installs the newest version of World of Warcraft: Forever. TortoiseBotsForeverRollback brings back the version your TortoiseBotsForever server needs.
 
 ## Start
 
@@ -8,16 +8,16 @@ Extract the archive. Nothing has to be installed.
 
 | System | Start | Note |
 |---|---|---|
-| Windows 10 and 11 (64-bit) | `TortoiseRollback.exe` | Not signed, so Windows may ask before the first start |
-| Linux (x64, with a desktop) | `TortoiseRollback` | Installs the Windows game, which you run with Wine or Proton |
-| macOS 14 or newer | `TortoiseRollback.app` | Not notarized. Allow the first start under System Settings › Privacy & Security |
+| Windows 10 and 11 (64-bit) | `TortoiseBotsForeverRollback.exe` | Not signed, so Windows may ask before the first start |
+| Linux (x64, with a desktop) | `TortoiseBotsForeverRollback` | Installs the Windows game, which you run with Wine or Proton |
+| macOS 14 or newer | `TortoiseBotsForeverRollback.app` | Not notarized. Allow the first start under System Settings › Privacy & Security |
 
 There are two macOS packages: `macos-arm64` for Apple silicon and `macos-x64` for Intel.
 
 ## Install an older version
 
 1. Close the game and Battle.net.
-2. Pick a version on the left. "Recommended" is the one the newest TortoiseBots release prefers, "Battle.net" is the one Battle.net installs right now.
+2. Pick a version on the left. "Recommended" is the one the newest TortoiseBotsForever release prefers, "Battle.net" is the one Battle.net installs right now.
 3. Check the folders and the game language, then press **Continue**. You see how much is copied and how much is downloaded before anything big happens.
 4. Press **Install now**.
 5. In your launcher, choose the new folder as the game folder.
@@ -37,13 +37,13 @@ There are two macOS packages: `macos-arm64` for Apple silicon and `macos-x64` fo
 
 ## Which versions does my server accept?
 
-The marks follow the newest TortoiseBots release. Its list of client builds is read at every start, so new server releases show up by themselves.
+The marks follow the newest TortoiseBotsForever release. Its list of client builds is read at every start, so new server releases show up by themselves.
 
 Is your server older, or a different one? Put a text file named `supported-builds.txt` with one build number per line, the preferred one first, next to the program. It then replaces the online list.
 
 ## Privacy
 
-No account, no password, no telemetry. The program connects to Blizzard's download and version servers, to wago.tools for the version history and to GitHub for the builds TortoiseBots accepts. The lists read last are stored in a folder named `TortoiseRollback`:
+No account, no password, no telemetry. The program connects to Blizzard's download and version servers, to wago.tools for the version history and to GitHub for the builds TortoiseBotsForever accepts. The lists read last are stored in a folder named `TortoiseBotsForeverRollback`:
 
 - Windows: `%LOCALAPPDATA%`
 - Linux: `~/.local/share`
