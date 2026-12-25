@@ -43,7 +43,7 @@ Is your server older, or a different one? Put a text file named `supported-build
 
 ## Privacy
 
-No account, no password, no telemetry. The program connects to Blizzard's download and version servers, to wago.tools for the version history and to GitHub for the builds TortoiseBotsForever accepts. The lists read last are stored in a folder named `TortoiseBotsForeverRollback`:
+No account, no password, no telemetry. The program connects to Blizzard's download and version servers, to wago.tools for the version history and to GitLab and GitHub for the builds TortoiseBotsForever accepts. The lists read last are stored in a folder named `TortoiseBotsForeverRollback`:
 
 - Windows: `%LOCALAPPDATA%`
 - Linux: `~/.local/share`
